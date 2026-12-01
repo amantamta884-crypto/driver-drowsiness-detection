@@ -1,0 +1,4 @@
+opencv-python>=4.9.0
+numpy>=1.26.0
+dlib>=19.24.0
+pygame-ce>=2.5.0
